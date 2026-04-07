@@ -1,0 +1,30 @@
+﻿<Application  x:Class="ScheduleStudent.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:ScheduleStudent" >
+
+    <Application.Resources>
+    <Style TargetType="ComboBoxItem">
+        <Setter Property="HorizontalContentAlignment" Value="Left"/>
+        <Setter Property="VerticalContentAlignment" Value="Center"/>
+    </Style>
+        
+    </Application.Resources>
+    <Application.MainWindow>
+        <local:Сredentials Visibility="Visible" />
+    </Application.MainWindow>
+</Application>
+
+
+
+
+<!--<Application x:Class="ScheduleStudent.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:ScheduleStudent"  >
+
+    <Application.MainWindow>
+        <local:DocumentWindow Visibility="Visible" />
+    </Application.MainWindow>
+
+</Application>-->

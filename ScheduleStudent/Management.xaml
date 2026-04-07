@@ -1,0 +1,27 @@
+﻿<Window x:Class="ScheduleStudent.Management"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ScheduleStudent"
+        mc:Ignorable="d"
+        Title="Учительская" Height="450" Width="800" Background="LightBlue" WindowState="Maximized" SizeToContent="Manual">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <TextBlock Text="Окно учителя" FontSize="20" FontWeight="Bold" 
+                HorizontalAlignment="Center" Margin="10"/>
+
+        <!-- Кнопки навигации -->
+        <StackPanel Grid.Row="1" Orientation="Vertical" HorizontalAlignment="Center" Margin="20">
+            <Button Content="Журнал" Width="200" Height="40" Click="UsersButton_Click" Margin="5"/>
+            <Button Content="Документы" Width="200" Height="40" Click="TeachersButton_Click" Margin="5"/>
+            <Button Content="Расписание" Width="200" Height="40" Click="StudentsButton_Click" Margin="5"/>
+            <Button Content="Выход" Width="200" Height="40" Click="ExitButton_Click" Margin="5"/>
+        </StackPanel>
+    </Grid>
+</Window>
